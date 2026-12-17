@@ -38,7 +38,7 @@ MindSpace is a personal productivity web application designed to help users orga
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone git clone https://github.com/Baskarsarathi0755/MindSpace.git
    ```
 
 2. Navigate to the project folder:
