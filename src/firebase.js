@@ -3,15 +3,15 @@ import { initializeApp } from "firebase/app";
 import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
-// Firebase configuration
+// Read Firebase configuration from .env
 const firebaseConfig = {
-  apiKey: "AIzaSyAC7pR_Orm9xbN5w5jXlFVSQqW40_cvqT0",
-  authDomain: "mindspace-80de6.firebaseapp.com",
-  projectId: "mindspace-80de6",
-  storageBucket: "mindspace-80de6.firebasestorage.app",
-  messagingSenderId: "743973833073",
-  appId: "1:743973833073:web:8b78aff1e446d873a64ed0",
-  measurementId: "G-430ZX4256C"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID
 };
 
 // Initialize Firebase
@@ -20,5 +20,5 @@ const app = initializeApp(firebaseConfig);
 // Initialize Authentication
 export const auth = getAuth(app);
 
-// Initialize Firestore Database
+// Initialize Firestore
 export const db = getFirestore(app);
